@@ -316,6 +316,10 @@ Fill in:
 - Executive abstract
 - Academic / organizational alignment
 
+The Document guide follows the executive abstract and lists top-level sections
+and References. Run pdfLaTeX twice after edits to refresh the page numbers.
+Repeat if LaTeX requests another pass.
+
 ---
 
 ## `sections/02_introduction.tex`
