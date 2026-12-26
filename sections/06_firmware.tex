@@ -4,6 +4,55 @@
 
 \section{Software Design}
 
+\subsection{Software / Control Logic}
+
+Describe the software architecture, control strategy, data processing,
+decision-making, communication logic, and fault-handling process.
+
+% ------------------------------------------------------------
+% Standard Pseudocode
+% ------------------------------------------------------------
+\subsection{Pseudocode / Algorithm}
+
+Use pseudocode to describe the principal operating algorithm. Replace the
+example below with project-specific logic.
+
+\begin{algorithm}[H]
+\caption{System Operating Algorithm}
+\label{alg:system_operation}
+
+\KwIn{System inputs / sensor data / user commands}
+\KwOut{Control outputs / system status}
+
+Initialize system\;
+Initialize sensors, actuators, and communication interfaces\;
+
+\While{system is active}{
+    Read input parameters\;
+    Validate input data\;
+    Process input data\;
+
+    \eIf{operating condition is normal}{
+        Generate control output\;
+        Update system status\;
+    }{
+        Execute fault-handling procedure\;
+        Generate warning / alert\;
+    }
+
+    Update user interface / monitoring data\;
+}
+
+Shutdown system safely\;
+
+\end{algorithm}
+
+\subsection{Operating Sequence}
+
+Describe the normal operating sequence from system initialization through
+shutdown. Refer to the system block diagram in the figures folder, when
+provided, and Algorithm~\ref{alg:system_operation} where appropriate.
+
 \subsection{Software Modules and Responsibilities}
 
 Identify the main software modules and describe each module's responsibility,
@@ -33,8 +82,7 @@ def process_record(record):
 Describe how data moves between software modules and connected devices.
 Define the relevant message formats, commands, sensor records, status fields,
 and communication protocols. Record timing requirements and data validation
-where applicable. Refer to the operating algorithm in the methodology section
-rather than repeating it here.
+where applicable. Refer to Algorithm~\ref{alg:system_operation} for the control logic.
 
 \subsection{Fault Handling and Recovery}
 

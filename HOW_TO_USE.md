@@ -236,7 +236,7 @@ Most projects should include pseudocode.
 The standard location is:
 
 ```text
-sections/05_methodology.tex
+sections/06_firmware.tex
 ```
 
 The template already includes an `algorithm2e` pseudocode environment.
@@ -388,15 +388,6 @@ The standard order is:
 
 5.3 Subsystem Configuration
     → Individual subsystem descriptions
-
-5.4 Software / Control Logic
-    → Software architecture
-
-5.5 Pseudocode / Algorithm
-    → Main system algorithm
-
-5.6 Operating Sequence
-    → Normal operation
 ```
 
 The two main diagrams should not be removed unless the project genuinely does
@@ -406,15 +397,20 @@ not contain the corresponding engineering artifact.
 
 ## `sections/06_firmware.tex`
 
-Use this for:
+The Software Design section follows this order.
 
-- Software modules and responsibilities
-- Data flow and communication
-- Fault handling and recovery
+```text
+6.1 Software / Control Logic
+6.2 Pseudocode / Algorithm
+6.3 Operating Sequence
+6.4 Software Modules and Responsibilities
+6.5 Data Flow and Communication
+6.6 Fault Handling and Recovery
+```
 
-Methodology explains how the system operates; this section explains how the
-software is organized to support that operation. Reference the methodology's
-algorithm and the system failure recovery protocol rather than repeating them.
+Reference the operating algorithm and the system failure recovery protocol
+where relevant to avoid repeating them.
+
 Use the illustrative code structure as a guide to the expected level of detail.
 Replace it with representative project-specific code in the appropriate language,
 adapting the structure to the actual design. Do not duplicate the complete source
